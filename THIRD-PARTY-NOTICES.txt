@@ -42,8 +42,9 @@ PawnIO 2.1 setup (PawnIO_setup.exe)
   Copyright (c) namazso.
   License: GNU General Public License, version 2
   Source: https://github.com/namazso/PawnIO (tag 2.1.0) and
-          https://github.com/namazso/PawnIO.Setup (tag 2.1.0). A copy is attached
-          to the Power Cap release this program came from.
+          https://github.com/namazso/PawnIO.Setup (tag 2.1.0). A copy is kept
+          with the Power Cap downloads, in the third-party folder of
+          https://github.com/ShadowXe/PowerCap
   Website: https://pawnio.eu/
 
 
