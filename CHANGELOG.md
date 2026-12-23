@@ -1,6 +1,6 @@
 # Changelog
 
-## 3.0
+## 3.0.1
 
 First public release.
 
