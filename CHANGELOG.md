@@ -10,4 +10,4 @@ First public release.
 - In-game overlay with FPS, GPU, CPU and RAM, OLED rotation, and it moves away from the mouse. FPS works in DirectX 9 to 12, Vulkan and OpenGL games.
 - Editable shortcuts, live gauges, ten-minute power history, a system details page and six themes.
 - English, Arabic, Chinese, Japanese, Korean, Russian, French and Spanish.
-- Installer or single-file app, with built-in updates.
+- Installer with a language choice, an uninstaller, and built-in updates.

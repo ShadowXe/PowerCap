@@ -36,7 +36,7 @@ Power Cap starts with whatever your PC already uses and changes nothing until yo
 
 **Processor**
 - Turbo Boost on/off, energy performance preference, maximum clock speed and the number of active cores, all in the same spirit as tools like QuickCPU.
-- Long-term (PL1-style, averaged over 28 seconds) and short-term (PL2-style) package power targets: Power Cap reads the real package power from Windows' energy meter and adjusts the clock limit to hold them. It never changes the processor's own PL1/PL2 settings.
+- Long-term (PL1-style, averaged over 28 seconds) and short-term (PL2-style) package power targets: Power Cap reads the real package power from Windows' energy meter and adjusts the clock limit to hold them. It never changes the processor's own PL1/PL2 settings. The sliders start at stock, and *Reset* puts them back there. On Intel processors stock shows the real PL1 and PL2 values.
 
 **In-game overlay**
 - A small bar on top of your game that looks like this: `144 | GPU 97% 62° | CPU 35% 55° | RAM 12.4/32`
@@ -76,7 +76,7 @@ This was the whole point, so here's exactly what it touches and what it doesn't.
 
 - **GPU:** it only *lowers* two things: the power limit and the maximum core clock. It goes through NVML, NVIDIA's own driver library (the same one `nvidia-smi` uses). It never touches voltage, clock offsets, memory clocks, fans or the VBIOS, and it can't set a limit above your card's stock value. Running a card under its stock power limit is the opposite of overclocking. It runs cooler and quieter.
 - **CPU:** it only uses the documented Windows processor power settings, the same ones you'd find in *Power Options > Advanced settings*. No writes to CPU registers, no voltage changes. The limits go into a temporary copy of your power plan, so your own plan is never edited, and settings you didn't apply keep your plan's own values.
-- **CPU temperature:** read with the built-in LibreHardwareMonitor library through PawnIO, a signed, open-source driver. Power Cap uses it only to read sensors, and it is installed only if you leave its box ticked in the installer.
+- **CPU temperature:** read with the built-in LibreHardwareMonitor library through PawnIO, a signed, open-source driver. Power Cap uses it only to read the CPU's temperature and, on Intel, its stock power limits. It is installed only if you leave its box ticked in the installer.
 - **Getting back:** press *Reset*, or exit with "Reset all limits when Power Cap exits" on (the default), and everything goes back to how it was. If the PC crashes or loses power while limits are on, GPU limits clear on reboot, and Power Cap undoes anything left over the next time it starts (or when you uninstall it).
 
 ## Requirements
@@ -90,7 +90,7 @@ This was the whole point, so here's exactly what it touches and what it doesn't.
 ## Getting started
 
 1. Download `Power-Cap-3.0-Setup.exe` from the [Releases](../../releases/latest) page and run it. The installer isn't code-signed yet, so Windows SmartScreen may show "Windows protected your PC" the first time. Click *More info*, then *Run anyway*.
-2. Install. Power Cap goes into `Program Files`, gets a Start menu shortcut (and a desktop one if you want), and from then on opens without a UAC prompt.
+2. Pick your language and install. The app opens in that language (you can change it later in Settings). Power Cap goes into `Program Files`, gets a Start menu shortcut (and a desktop one if you want), and from then on opens without a UAC prompt.
 3. Go to the **GPU** page, set your target, press **Safety check** if you want to know what to expect, then **Apply**. Do the same for any setting on the **CPU** page.
 4. Press **Reset** on a setting to put back what was there before, or **Alt + Y** to turn all applied limits off and back on.
 
