@@ -21,9 +21,9 @@
 
 ## Why I made this
 
-My RTX 5090 is rated for 575 W. In most of the games I play, it doesn't need anything close to that. The last few frames come at a huge cost in heat, fan noise and electricity, and I'd rather keep those watts. I wanted the card to sit at around 200 W and stay there, without overclocking tools, voltage curves or anything that could hurt the hardware.
+High-end rated cards draw a lot of power that goes up to 650W~ this is no more with PowerCap. I wanted the card to sit at around 200 W and stay there, without overclocking tools, voltage curves, or anything that could hurt the hardware.
 
-NVIDIA's own settings won't let you set a power limit that low on a 5090 (the floor is 400 W), and the Windows CPU options are buried three menus deep. So I built this app that handles both in one place and puts everything back the way it was when you're done. I've tested it on my own PC with an RTX 5090, and every change it makes is recorded in its activity log so you can see exactly what it did.
+NVIDIA's own settings won't let you set a power limit that low on a 5090, for example (the floor is 400 W), and the Windows CPU options are buried three menus deep. So I built this app that handles both in one place and puts everything back the way it was when closed. I've tested it on my own PC, and every change it makes is recorded in its activity log so you can see exactly what it did.
 
 ## What it does
 
