@@ -5,8 +5,7 @@
 <h1 align="center">Power Cap</h1>
 
 <p align="center">
-  Run your NVIDIA graphics card and your CPU at the wattage <i>you</i> pick, with an in-game overlay to watch it happen.<br>
-  Made by <a href="https://github.com/ShadowXe">ShadowXe</a>
+  Run your NVIDIA graphics card and your CPU at the wattage <i>you</i> pick, with an in-game overlay to watch it happen.
 </p>
 
 <p align="center">
