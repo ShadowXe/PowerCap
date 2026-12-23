@@ -21,7 +21,7 @@
 
 ## Why I made this
 
-High-end rated cards draw a lot of power that goes up to 650W~ this is no more with PowerCap. I wanted the card to sit at around 200 W and stay there, without overclocking tools, voltage curves, or anything that could hurt the hardware.
+High-end rated cards draw a lot of power that goes up to 650W~ this is no more with PowerCap. I wanted the card to sit at around 200 W and stay there while gaming. NO overclocking tools, voltage curves, or anything that could hurt the hardware in this app.
 
 NVIDIA's own settings won't let you set a power limit that low on a 5090, for example (the floor is 400 W), and the Windows CPU options are buried three menus deep. So I built this app that handles both in one place and puts everything back the way it was when closed. I've tested it on my own PC, and every change it makes is recorded in its activity log so you can see exactly what it did.
 
