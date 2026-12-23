@@ -131,7 +131,7 @@ Found a bug or have an idea? Use the **Feedback** button in *Settings*. It sends
 
 ## License
 
-Power Cap is free to use, but it is closed source: this repository holds the page, the documentation and the releases, not the source code. See [LICENSE](LICENSE) for the full terms. Power Cap includes LibreHardwareMonitorLib (MPL 2.0) and the PawnIO setup (GPL 2.0) unmodified, and an Arabic font based on IBM Plex Sans Arabic (OFL 1.1); see [THIRD-PARTY-NOTICES.txt](THIRD-PARTY-NOTICES.txt). The PawnIO source code is in the [third-party](third-party) folder.
+Power Cap is free to use. See [LICENSE](LICENSE) for the full terms. Power Cap includes LibreHardwareMonitorLib (MPL 2.0) and the PawnIO setup (GPL 2.0) unmodified, and an Arabic font based on IBM Plex Sans Arabic (OFL 1.1); see [THIRD-PARTY-NOTICES.txt](THIRD-PARTY-NOTICES.txt). The PawnIO source code is in the [third-party](third-party) folder.
 
 Made by [ShadowXe](https://github.com/ShadowXe).
 
