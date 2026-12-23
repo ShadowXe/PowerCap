@@ -1,0 +1,14 @@
+# Power Cap is closed source: this repository holds the page, the docs and the releases.
+# Only the files listed here can be added, so source code can't be committed by accident.
+*
+!.gitignore
+!.gitattributes
+!README.md
+!CHANGELOG.md
+!LICENSE
+!THIRD-PARTY-NOTICES.txt
+!docs/
+!docs/*.png
+!.github/
+!.github/ISSUE_TEMPLATE/
+!.github/ISSUE_TEMPLATE/*.yml

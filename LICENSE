@@ -5,8 +5,8 @@ Power Cap - License
 You may:
   - download Power Cap from the official GitHub page and use it, for personal
     or commercial purposes, on any number of computers;
-  - share the unmodified release archive, as long as this license and the
-    author's name stay with it and you do not charge for it.
+  - share the unmodified release files, as long as this license and the
+    author's name stay with them and you do not charge for them.
 
 You may not:
   - sell, rent or sublicense Power Cap, or bundle it with a paid product;
@@ -14,6 +14,13 @@ You may not:
     where applicable law expressly allows it despite this restriction;
   - distribute modified versions, or remove or change the author's name,
     copyright notice or this license.
+
+Open-source parts. Power Cap includes open-source components (a sensor
+library, the PawnIO setup, a font and .NET libraries). They belong to their
+authors and are covered by their own licenses, listed in the app under
+Settings > About > Licenses and in THIRD-PARTY-NOTICES.txt. The terms above
+apply to Power Cap itself. They do not limit any right those licenses give
+you for those components.
 
 No warranty. Power Cap is provided "as is", without warranty of any kind,
 express or implied, including but not limited to the warranties of

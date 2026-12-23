@@ -1,0 +1,31 @@
+name: Bug report
+description: Something in Power Cap doesn't work as it should
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What did you do, what did you expect, and what happened instead? Screenshots help.
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Power Cap version
+      placeholder: "3.0 (Settings > About)"
+    validations:
+      required: true
+  - type: input
+    id: hardware
+    attributes:
+      label: Graphics card and processor
+      placeholder: RTX 5090, Core i9-14900K
+    validations:
+      required: true
+  - type: textarea
+    id: log
+    attributes:
+      label: Activity log
+      description: Activity > Copy log, then paste the lines from around the time it happened.
+      render: text

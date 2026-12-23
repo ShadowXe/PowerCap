@@ -1,0 +1,13 @@
+# Changelog
+
+## 3.0
+
+First public release.
+
+- GPU power target from about half of your card's stock limit up to stock, never above it.
+- CPU limits: Turbo Boost, energy performance preference, maximum clock, active cores, and long-term and short-term package power.
+- Apply, Reset and Safety check on every setting. Power Cap starts with your PC's current settings and changes nothing until you press Apply.
+- In-game overlay with FPS, GPU, CPU and RAM, OLED rotation, and it moves away from the mouse. FPS works in DirectX 9 to 12, Vulkan and OpenGL games.
+- Editable shortcuts, live gauges, ten-minute power history, a system details page and six themes.
+- English, Arabic, Chinese, Japanese, Korean, Russian, French and Spanish.
+- Installer or single-file app, with built-in updates.
