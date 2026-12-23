@@ -76,7 +76,7 @@ This was the whole point, so here's exactly what it touches and what it doesn't.
 
 - **GPU:** it only *lowers* two things: the power limit and the maximum core clock. It goes through NVML, NVIDIA's own driver library (the same one `nvidia-smi` uses). It never touches voltage, clock offsets, memory clocks, fans or the VBIOS, and it can't set a limit above your card's stock value. Running a card under its stock power limit is the opposite of overclocking. It runs cooler and quieter.
 - **CPU:** it only uses the documented Windows processor power settings, the same ones you'd find in *Power Options > Advanced settings*. No writes to CPU registers, no voltage changes. The limits go into a temporary copy of your power plan, so your own plan is never edited, and settings you didn't apply keep your plan's own values.
-- **CPU temperature:** read with the built-in LibreHardwareMonitor library through PawnIO, a signed, open-source driver. Power Cap uses it only to read sensors, and installs it only if you agree (a box in the installer, or a button on the CPU page).
+- **CPU temperature:** read with the built-in LibreHardwareMonitor library through PawnIO, a signed, open-source driver. Power Cap uses it only to read sensors, and it is installed only if you leave its box ticked in the installer.
 - **Getting back:** press *Reset*, or exit with "Reset all limits when Power Cap exits" on (the default), and everything goes back to how it was. If the PC crashes or loses power while limits are on, GPU limits clear on reboot, and Power Cap undoes anything left over the next time it starts (or when you uninstall it).
 
 ## Requirements
@@ -85,7 +85,7 @@ This was the whole point, so here's exactly what it touches and what it doesn't.
 - .NET Framework 4.x (already included with Windows)
 - An NVIDIA graphics card with a current driver for the GPU features. The CPU features work with Intel and AMD processors, though a few options (like energy preference) depend on what your CPU supports.
 - Administrator rights. Power limits are system settings, so Windows asks once when the app starts. If you turn on *Start with Windows*, it starts at sign-in without the prompt.
-- For CPU temperatures: the PawnIO driver, included (Power Cap offers to install it). No separate LibreHardwareMonitor needed.
+- For CPU temperatures: the PawnIO driver, included and installed together with Power Cap (once, not at every start). No separate LibreHardwareMonitor needed.
 
 ## Getting started
 
@@ -94,7 +94,7 @@ This was the whole point, so here's exactly what it touches and what it doesn't.
 3. Go to the **GPU** page, set your target, press **Safety check** if you want to know what to expect, then **Apply**. Do the same for any setting on the **CPU** page.
 4. Press **Reset** on a setting to put back what was there before, or **Alt + Y** to turn all applied limits off and back on.
 
-Prefer no installer? Download `PowerCap.exe`: it's the whole app in one file. Settings and the log are kept in `C:\ProgramData\Power Cap`. *Start with Windows* needs the installed version.
+Settings and the log are kept in `C:\ProgramData\Power Cap`.
 
 To uninstall, use *Settings > Apps > Installed apps* in Windows, or *Uninstall Power Cap* in the install folder. It puts your GPU and CPU back to how they were first, then removes the app, its shortcuts and its scheduled tasks.
 
@@ -120,7 +120,7 @@ Usually some, but much less than you'd expect. The top of the power curve is whe
 No. NVIDIA power limits always reset at reboot. Start Power Cap again and press *Apply* (or Alt + Y), or turn on *Start with Windows* so it's there when you need it.
 
 **Why is the CPU temperature blank?**
-Windows doesn't provide it. Install the PawnIO driver from the CPU page (or tick the box in the installer) and the number shows up within a few seconds.
+Windows doesn't provide it, so Power Cap needs the PawnIO driver. If you skipped it, install it from the CPU page and the number shows up within a few seconds.
 
 **Can I use it on an AMD or Intel graphics card?**
 Not for the GPU limits right now. The CPU page, the overlay and the monitoring still work.
