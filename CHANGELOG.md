@@ -1,5 +1,9 @@
 # Changelog
 
+## 3.0.2
+
+- CPU package power: the long-term and short-term sliders move together, so both always show what the CPU will really do. Before, the short-term limit could be set below the long-term one, which then did nothing.
+
 ## 3.0.1
 
 First public release.

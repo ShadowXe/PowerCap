@@ -89,7 +89,7 @@ This was the whole point, so here's exactly what it touches and what it doesn't.
 
 ## Getting started
 
-1. Download `Power-Cap-3.0.1-Setup.exe` from the [Releases](../../releases/latest) page and run it. The installer isn't code-signed yet, so Windows SmartScreen may show "Windows protected your PC" the first time. Click *More info*, then *Run anyway*.
+1. Download the installer (`Power-Cap-...-Setup.exe`) from the [Releases](../../releases/latest) page and run it. The installer isn't code-signed yet, so Windows SmartScreen may show "Windows protected your PC" the first time. Click *More info*, then *Run anyway*.
 2. Pick your language and install. The app opens in that language (you can change it later in Settings). Power Cap goes into `Program Files`, gets a Start menu shortcut (and a desktop one if you want), and from then on opens without a UAC prompt.
 3. Go to the **GPU** page, set your target, press **Safety check** if you want to know what to expect, then **Apply**. Do the same for any setting on the **CPU** page.
 4. Press **Reset** on a setting to put back what was there before, or **Alt + Y** to turn all applied limits off and back on.
